@@ -1,0 +1,144 @@
+:host {
+  display: block;
+}
+article {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--series);
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--series);
+  flex: none;
+}
+h3 {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.ghost {
+  margin-left: auto;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+}
+.ghost:hover {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+.desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.flags li {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+.flags li.danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 12px;
+  margin: 0;
+}
+dl .wide {
+  grid-column: 1 / -1;
+}
+dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+dd {
+  margin: 2px 0 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.big {
+  font-size: 26px;
+  font-weight: 700;
+  margin-right: 8px;
+}
+.delta {
+  font-size: 13px;
+  font-weight: 600;
+  margin-right: 6px;
+}
+.up {
+  color: var(--ok);
+}
+.down {
+  color: var(--danger);
+}
+.small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+}
+.mono {
+  font-family: var(--mono);
+}
+.muted {
+  color: var(--muted);
+}
+.error {
+  color: var(--danger);
+  margin: 0;
+}
+footer {
+  margin-top: auto;
+  display: flex;
+  gap: 14px;
+  font-size: 13px;
+}
+a {
+  color: var(--link);
+}
+button:not(.ghost) {
+  align-self: start;
+  font: inherit;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-raised);
+  color: var(--text);
+  cursor: pointer;
+}
