@@ -1,0 +1,101 @@
+:host {
+  display: block;
+}
+.frame {
+  position: relative;
+}
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+  touch-action: pan-y;
+}
+svg:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+}
+.axis {
+  fill: var(--muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.line {
+  fill: none;
+  stroke-width: 2.25;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.cursor {
+  stroke: var(--muted);
+  stroke-dasharray: 3 3;
+}
+.bar {
+  transition: opacity 0.15s;
+}
+.bar:hover {
+  opacity: 0.8;
+}
+.tip {
+  position: absolute;
+  top: 8px;
+  min-width: 180px;
+  pointer-events: none;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 8px 10px;
+  font-size: 12px;
+  display: grid;
+  gap: 4px;
+}
+.tip span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tip b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.tip i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+details {
+  margin-top: 8px;
+  font-size: 13px;
+}
+summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+.table-wrap {
+  overflow-x: auto;
+  max-height: 260px;
+  margin-top: 8px;
+}
+table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  width: 100%;
+}
+th,
+td {
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+  white-space: nowrap;
+}
+th[scope='row'],
+thead th:first-child {
+  text-align: left;
+}
